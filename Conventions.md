@@ -1,7 +1,7 @@
 # Nommages
 ## Code
 ### Classes
-Le nom des classes s'écrit en **camel case**.
+Le nom des classes s'écrit en **pascal case**.
  
 *Exemple :*
 ```python 
@@ -9,7 +9,7 @@ class AwsVpcManager:
 ```
 
 ### Méthodes et fonctions 
-Le nom des méthodes et des fonctions s'écrit en minuscules et la séparation des mots se fait par un `_`.
+Le nom des méthodes et des fonctions s'écrit en **snake case**.
 
 *Exemple :*
 ```python 
@@ -17,7 +17,8 @@ def create_vpc():
 ```
 
 ### Variables 
-Le nom des variables s'écrit en minuscules et la séparation des mots se fait par un `_`.
+Le nom des variables s'écrit en **snake case**.
+
 *Exemple :*
 ```python
 vpc_tag_name = "name"
@@ -45,7 +46,7 @@ Boolean : True if the vpc exists
 ```
 
 ## Features git
-Le nom des features s'écrit en minuscules et la séparation des mots se fait par un `_`.
+Le nom des features s'écrit en **snake case**.
 
 *Exemple :*
 ```bash
