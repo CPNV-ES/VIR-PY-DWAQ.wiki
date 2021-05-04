@@ -1,14 +1,35 @@
-# Un titre
+# Nommages
+## Code
+### Classes
+Le nom des classes s'écrit en **camel case**.
+ 
+*Exemple :*
+```python 
+class AwsVpcManager:
+```
 
-## Nommage
-Classes avec majuscules, exemple : `AwsVpcManager`
+### Méthodes et fonctions 
+Le nom des méthodes et des fonctions s'écrit en minuscules et la séparation des mots se fait par un `_`.
 
-Méthodes et fonctions en minuscules, exemple : `create_vpc`
+*Exemple :*
+```python 
+def create_vpc():
+```
 
-Variables en minuscules, exemple : `vpc_tag_name`
+### Variables 
+Le nom des variables s'écrit en minuscules et la séparation des mots se fait par un `_`.
+*Exemple :*
+```python
+vpc_tag_name = "name"
+```
 
-## Commentaire
-Exemple :
+### Commenter une méthode ou une fonction
+Le commentaire d'une méthode ou d'une fonction est constitué :
+1. De la fonctionalité
+2. Des paramètres
+3. Du retour
+
+*Exemple :*
 ```python
 """Create a new vpc
 
@@ -21,4 +42,12 @@ Returns
 -------
 Boolean : True if the vpc exists
 """
+```
+
+## Features git
+Le nom des features s'écrit en minuscules et la séparation des mots se fait par un `_`.
+
+*Exemple :*
+```bash
+vpc_manager
 ```
