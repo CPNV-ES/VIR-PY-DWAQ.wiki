@@ -1,9 +1,11 @@
 # Un titre
 
 ## Nommage
-Classes avec majuscules, exemple : AwsVpcManager
-Méthodes et fonctions en minuscules, exemple : create_vpc
-Variables en minuscules, exemple : vpc_tag_name
+Classes avec majuscules, exemple : `AwsVpcManager`
+
+Méthodes et fonctions en minuscules, exemple : `create_vpc`
+
+Variables en minuscules, exemple : `vpc_tag_name`
 
 ## Commentaire
 Exemple :
