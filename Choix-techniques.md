@@ -9,6 +9,8 @@ Nous avons choisi d'utiliser PyCharm Community parce que c'est un IDE dédier po
 L'outil utilisé est la librairie standard [unittest](https://docs.python.org/3/library/unittest.html).
 Particularité depuis la version de python 3.8 il est possible de réalisé des tests unitaires asynchrones en utilisant en supplément [asyncio](https://docs.python.org/3/library/asyncio.html) et en remplaçant la class TestCase présent dans les exemples par [IsolatedAsyncioTestCase](https://docs.python.org/3/library/unittest.html#unittest.IsolatedAsyncioTestCase).
 
+Pour lancer un test, utiliser la commande python -m unittest tests._nom-du-test_ à la racine du projet
+
 ### Exemple
 
 ```python
