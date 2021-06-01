@@ -28,7 +28,7 @@ vpc_tag_name = "name"
 1. Cliquer sur la fonction puis faire ALT+ENTER.
 2. Insérer le return type et les paramètres
 
-[https://www.jetbrains.com/help/pycharm/creating-documentation-comments.html#4d45bce0](Plus d'informations)
+[Plus d'informations](https://www.jetbrains.com/help/pycharm/creating-documentation-comments.html#4d45bce0)
 
 ## Features git
 Le nom des features s'écrit en **snake case**.
