@@ -28,7 +28,7 @@ vpc_tag_name = "name"
 Ouvrez 3 *"*, puis tapez ENTER.
 
 *Exemple : *
-```
+```python
 """
 Detach the specified internet gateway from the vpc
 @param igw_tag_name: name of the internet gateway
