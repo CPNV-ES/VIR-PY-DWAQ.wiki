@@ -25,9 +25,9 @@ vpc_tag_name = "name"
 ```
 
 ### Commenter une méthode ou une fonction
-Ouvrez 3 guillemets, puis tapez ENTER.
+Ouvrez 3 *guillemets*, puis tapez ENTER.
 
-*Exemple : *
+*Exemple :*
 ```python
 """
 Detach the specified internet gateway from the vpc
