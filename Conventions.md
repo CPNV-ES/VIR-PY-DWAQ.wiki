@@ -25,8 +25,20 @@ vpc_tag_name = "name"
 ```
 
 ### Commenter une méthode ou une fonction
-1. Cliquer sur la fonction puis faire ALT+ENTER.
-2. Insérer le return type et les paramètres
+Ouvrez 3 *"*, puis tapez ENTER.
+
+*Exemple : *
+```
+"""
+Detach the specified internet gateway from the vpc
+@param igw_tag_name: name of the internet gateway
+@type igw_tag_name: str
+@return: attached vpc id
+@rtype: int
+@raise: exception when the specified internet gateway does not exist
+@raise: exception when the specified internet gateway is not attached
+"""
+```
 
 [Plus d'informations](https://www.jetbrains.com/help/pycharm/creating-documentation-comments.html#4d45bce0)
 
